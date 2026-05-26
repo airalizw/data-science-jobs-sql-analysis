@@ -46,7 +46,3 @@ Used SQL to query and analyze a cleaned dataset of 672 data science job postings
 
 **## Related Project**
 This analysis builds on the Data Science Jobs Analysis project completed in Excel. See that repository for full data cleaning documentation including handling of coded missing values represented as negative 1 across multiple columns.
-
----
-
-Ready to paste into GitHub! 💪
