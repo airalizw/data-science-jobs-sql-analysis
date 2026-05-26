@@ -1,18 +1,18 @@
-**# Data Science Jobs SQL Analysis 💼**
+ ## Data Science Jobs SQL Analysis 💼
 
-**## Project Overview**
+## Project Overview
 Used SQL to query and analyze a cleaned dataset of 672 data science job postings scraped from Glassdoor via Kaggle. Queries were written to explore hiring trends by sector, industry, location, and company rating. This project is the second phase of the Data Science Jobs analysis and data was cleaned in Excel prior to SQL querying.
 
-**## Tools Used**
+## Tools Used
 - DB Browser for SQLite
 - SQL: SELECT, WHERE, GROUP BY, ORDER BY, DISTINCT, aggregate functions (COUNT, AVG)
 
-**## Dataset**
+## Dataset
 - Source: Kaggle via Glassdoor
 - Rows: 672 job postings
 - Columns: Job Title, Salary Estimate, Job Description, Rating, Company Name, Location, Headquarters, Size, Founded, Type of Ownership, Industry, Sector
 
-**## Questions Answered**
+## Questions Answered
 
 | # | Question | Result |
 |---|---|---|
@@ -32,17 +32,17 @@ Used SQL to query and analyze a cleaned dataset of 672 data science job postings
 | 14 | Sector with most job postings | Information Technology = 188 |
 | 15 | Top 5 sectors by job count with average rating | IT leads with 188 postings and 4.02 avg rating |
 
-**## Key Findings**
+## Key Findings
 - Information Technology dominates hiring with 188 of 672 postings confirming it as the primary sector for data science roles
 - San Francisco leads all cities with 69 postings and New York follows with 50 suggesting strong geographic concentration on the coasts
 - The overall average company rating is 3.59 out of 5 indicating moderate employee satisfaction across the industry
 - Transportation Equipment Manufacturing and Video Games have the highest average ratings at 4.6 and 4.47 respectively suggesting smaller niche industries offer stronger employee experience
 - Unknown sector accounts for 71 postings which is consistent with the data quality issue identified in the Excel cleaning phase
 
-**## Business Recommendations**
+## Business Recommendations
 - Data science job seekers should target Information Technology and Business Services sectors first as they represent the highest volume of opportunities
 - Candidates outside San Francisco and New York should prioritize companies offering remote options given the strong geographic concentration of postings
 - Companies in niche industries like Video Games and Publishing offer higher average ratings and may provide better employee satisfaction despite fewer openings
 
-**## Related Project**
+## Related Project
 This analysis builds on the Data Science Jobs Analysis project completed in Excel. See that repository for full data cleaning documentation including handling of coded missing values represented as negative 1 across multiple columns.
